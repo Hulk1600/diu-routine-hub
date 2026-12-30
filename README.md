@@ -26,3 +26,9 @@ To reduce confusion around class schedules and give DIU students a single, easy-
 1. Find your batch and section in the routine list.
 2. Check the day-wise schedule for your class times and rooms.
 3. Re-check the hub whenever a routine change is announced by your department or CR.
+
+## Keeping Routines Accurate
+
+- Confirm any last-minute room or time change against the latest department or CR notice; official notices take priority over this hub.
+- When a routine is updated, record the batch, section, day, time, and room together so students can spot what changed.
+- Report an outdated entry with the course and section so it can be corrected quickly.
