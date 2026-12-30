@@ -15,3 +15,14 @@ A student-focused hub for Daffodil International University (DIU) class routines
 
 ## Purpose
 To reduce confusion around class schedules and give DIU students a single, easy-to-check routine reference.
+## Features
+
+- Routines organized by batch, section, day, and time
+- One central place to check class schedules instead of scattered notices
+- Simple, student-friendly structure that is easy to update each semester
+
+## How to Use
+
+1. Find your batch and section in the routine list.
+2. Check the day-wise schedule for your class times and rooms.
+3. Re-check the hub whenever a routine change is announced by your department or CR.
